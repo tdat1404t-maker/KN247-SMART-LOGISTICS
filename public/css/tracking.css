@@ -1,0 +1,412 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #111827;
+}
+
+.tracking-page {
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+.tracking-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.tracking-back {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #111827;
+    text-decoration: none;
+}
+
+.tracking-container h1 {
+    font-size: 32px;
+}
+
+.tracking-search {
+    display: flex;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.tracking-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.tracking-search button {
+    padding: 15px 30px;
+    background: #111827;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tracking-search button:hover {
+    background: #00b995;
+}
+
+.tracking-result {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+.tracking-status {
+    color: #00a884;
+    font-weight: bold;
+}
+
+.tracking-timeline {
+    margin-top: 30px;
+    border-left: 2px solid #00b995;
+    padding-left: 25px;
+}
+
+.tracking-event {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.tracking-dot {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: #00b995;
+    border-radius: 50%;
+    left: -33px;
+    top: 3px;
+}
+
+.tracking-event-content p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.tracking-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .tracking-search {
+        flex-direction: column;
+    }
+}
+/* KHUNG DANH SÁCH VẬN ĐƠN */
+
+.myship-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* BẢNG VẬN ĐƠN */
+
+.tracking-result .myship-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* TIÊU ĐỀ VÀ DỮ LIỆU */
+
+.tracking-result .myship-table th,
+.tracking-result .myship-table td {
+    padding: 18px 12px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+/* TIÊU ĐỀ */
+
+.tracking-result .myship-table th {
+    background: #f3f6fa;
+    color: #111827;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* NỘI DUNG */
+
+.tracking-result .myship-table td {
+    font-size: 14px;
+    color: #374151;
+}
+
+/* CHIỀU RỘNG TỪNG CỘT */
+
+.myship-table th:nth-child(1) {
+    width: 60px;
+}
+
+.myship-table th:nth-child(2) {
+    width: 230px;
+}
+
+.myship-table th:nth-child(3) {
+    width: 160px;
+}
+
+.myship-table th:nth-child(4) {
+    width: 190px;
+}
+
+.myship-table th:nth-child(5) {
+    width: 160px;
+}
+
+/* NÚT XEM HÀNH TRÌNH */
+
+.myship-table td a {
+    display: inline-block;
+    padding: 10px 14px;
+    background: #111827;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.myship-table td a:hover {
+    background: #00b995;
+    color: white;
+}
+
+/* HIỆU ỨNG DÒNG */
+
+.myship-table tbody tr:hover {
+    background: #f8fafc;
+}
+/* FORM ĐẶT GỬI HÀNG */
+
+.pickup-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.pickup-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.pickup-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.pickup-form input:focus {
+    outline: none;
+    border-color: #00b995;
+}
+
+.pickup-wide {
+    grid-column: 1 / -1;
+}
+
+.pickup-submit {
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #111827;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pickup-submit:hover {
+    background: #00b995;
+}
+
+@media (max-width: 768px) {
+    .pickup-form {
+        grid-template-columns: 1fr;
+    }
+}
+.shipment-success {
+    padding: 15px;
+    background: #d1fae5;
+    color: #065f46;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+/* Ô nhập bị lỗi */
+
+.pickup-form input.input-invalid {
+    border: 2px solid #dc2626;
+    background: #fff7f7;
+}
+
+/* Thông báo bên dưới ô */
+
+.pickup-form .field-error {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+/* Khi người dùng sửa ô bị lỗi */
+
+.pickup-form input.input-invalid:focus {
+    outline: none;
+    border-color: #dc2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+/* GHI CHÚ ĐƠN HÀNG */
+
+.pickup-form textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font: inherit;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.pickup-form textarea:focus {
+    outline: none;
+    border-color: #00b995;
+}
+
+.pickup-form textarea::placeholder {
+    color: #9ca3af;
+}
+
+.pickup-form textarea.input-invalid {
+    border: 2px solid #dc2626;
+    background: #fff7f7;
+}
+.smart-track-search {
+    display: flex;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.smart-track-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.smart-track-search button {
+    background: #111827;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+.smart-track-search button:hover {
+    background: #00b995;
+}
+
+#smart-track-error {
+    color: #dc2626;
+    font-size: 13px;
+}
+/* =========================================
+   KN247 - THỜI GIAN GIAO HÀNG DỰ KIẾN
+========================================= */
+
+.tracking-eta {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    margin: 25px 0;
+    padding: 24px;
+
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    border-radius: 14px;
+
+    transition: 0.3s ease;
+}
+
+.tracking-eta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(13, 148, 136, 0.10);
+}
+
+.tracking-eta-icon {
+    width: 54px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: #ffffff;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.tracking-eta-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tracking-eta-content span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.tracking-eta-content strong {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.tracking-eta-content small {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .tracking-eta {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .tracking-eta-content strong {
+        font-size: 19px;
+    }
+}

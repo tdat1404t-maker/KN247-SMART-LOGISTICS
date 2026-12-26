@@ -1,0 +1,1 @@
+<?php class Pricing{static function all(){return db()->query('SELECT * FROM pricings ORDER BY id')->fetchAll();}}

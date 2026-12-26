@@ -1,0 +1,1 @@
+<?php function tracking_status_label($s):string{return SHIPMENT_STATUS[$s]??$s;} function find_shipment($code):?array{$q=db()->prepare('SELECT s.*,c.name customer_name,c.phone customer_phone FROM shipments s LEFT JOIN customers c ON c.id=s.customer_id WHERE s.tracking_code=?');$q->execute([$code]);return $q->fetch()?:null;}

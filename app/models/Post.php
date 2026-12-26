@@ -1,0 +1,1 @@
+<?php class Post{static function all(){return db()->query('SELECT * FROM posts ORDER BY published_at DESC,id DESC')->fetchAll();}static function find($id){$q=db()->prepare('SELECT * FROM posts WHERE id=?');$q->execute([$id]);return $q->fetch()?:null;}}

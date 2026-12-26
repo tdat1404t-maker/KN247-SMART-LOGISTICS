@@ -1,0 +1,1 @@
+<!-- Navbar included in header.php -->

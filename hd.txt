@@ -1,0 +1,14 @@
+## 1. THÔNG TIN WEBSITE
+
+- **Tên dự án:** KN247 Logistics
+- **Website chính thức:** https://kn247.rf.gd
+- **Website chạy thử bằng XAMPP:** http://localhost/kn247/public/index.php
+- **Cơ sở dữ liệu:** `kn247_logistics`
+
+## 2. TÀI KHOẢN QUẢN TRỊ SUPERADMIN
+
+- **Vai trò:** SuperAdmin
+- **Email đăng nhập:** `tdat404t@gmail.com`
+- **Mật khẩu:** Mật khẩu SuperAdmin đã được cung cấp riêng.
+
+**Lưu ý:** Đây là tài khoản có quyền quản trị cao nhất. Không chia sẻ thông tin đăng nhập cho người không có thẩm quyền. Không đưa mật khẩu thật vào README công khai hoặc kho mã nguồn công cộng.

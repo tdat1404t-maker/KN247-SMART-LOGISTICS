@@ -1,0 +1,1 @@
+<?php class AdminPricingController{function index(){$pricings=Pricing::all();require BASE_PATH."/app/views/admin/pricing/index.php";}}

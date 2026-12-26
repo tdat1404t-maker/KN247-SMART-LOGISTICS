@@ -1,0 +1,1 @@
+-- Sample data is included in database/kn247.sql

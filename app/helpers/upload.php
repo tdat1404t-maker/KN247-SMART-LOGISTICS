@@ -1,0 +1,1 @@
+<?php function upload_image($f,$dir="posts"){return null;}

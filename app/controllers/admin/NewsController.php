@@ -1,0 +1,1 @@
+<?php class AdminNewsController{function index(){$posts=Post::all();require BASE_PATH."/app/views/admin/news/index.php";}}

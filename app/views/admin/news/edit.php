@@ -1,0 +1,1 @@
+<?php $title='Sửa bài viết';require BASE_PATH.'/app/views/admin/layouts/header.php';?><h1 class="h3 fw-bold">Sửa bài viết</h1><div class="kn-card p-4 mt-3"><p class="text-secondary">Màn hình khung dành cho CRUD bài viết.</p><a href="<?=APP_URL?>/admin/news" class="btn btn-outline-dark">← Danh sách</a></div><?php require BASE_PATH.'/app/views/admin/layouts/footer.php';?>

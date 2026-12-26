@@ -1,0 +1,1 @@
+<?php class Service{static function all(){return db()->query('SELECT * FROM services ORDER BY sort_order,id')->fetchAll();}}

@@ -1,0 +1,1 @@
+<?php class Surcharge{static function all(){return db()->query('SELECT * FROM surcharges ORDER BY id')->fetchAll();}}

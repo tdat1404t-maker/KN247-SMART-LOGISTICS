@@ -1,0 +1,1 @@
+<?php class ShipmentHistory{static function add($id,$d){db()->prepare('INSERT INTO shipment_histories(shipment_id,status,note,location,updated_at) VALUES(?,?,?,?,NOW())')->execute([$id,$d['status'],$d['note'],$d['location']]);db()->prepare('UPDATE shipments SET status=?,updated_at=NOW() WHERE id=?')->execute([$d['status'],$id]);}}

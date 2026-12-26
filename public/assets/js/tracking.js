@@ -1,0 +1,1 @@
+async function trackShipment(c){return fetch("../api/tracking.php?code="+encodeURIComponent(c)).then(r=>r.json())}

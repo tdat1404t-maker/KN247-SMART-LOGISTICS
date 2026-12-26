@@ -1,0 +1,1 @@
+<!-- Sidebar included in header.php -->

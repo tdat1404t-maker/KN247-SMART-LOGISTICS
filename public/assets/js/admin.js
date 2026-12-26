@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{if(window.knStats&&document.getElementById("shipmentChart"))new Chart(document.getElementById("shipmentChart"),{type:"bar",data:{labels:knStats.map(x=>x.status),datasets:[{label:"Số vận đơn",data:knStats.map(x=>x.total)}]}})});

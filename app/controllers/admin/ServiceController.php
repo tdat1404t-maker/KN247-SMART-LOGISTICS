@@ -1,0 +1,1 @@
+<?php class AdminServiceController{function index(){$services=Service::all();require BASE_PATH."/app/views/admin/services/index.php";}}

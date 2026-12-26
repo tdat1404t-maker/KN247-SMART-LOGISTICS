@@ -1,0 +1,1 @@
+-- Schema is in database/kn247.sql

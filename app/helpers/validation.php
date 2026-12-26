@@ -1,0 +1,1 @@
+<?php function e($v):string{return htmlspecialchars((string)$v,ENT_QUOTES,'UTF-8');} function post_str($k,$d=''):string{return trim((string)($_POST[$k]??$d));}

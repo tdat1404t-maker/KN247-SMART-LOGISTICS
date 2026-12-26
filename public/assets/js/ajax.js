@@ -1,0 +1,1 @@
+async function knFetch(u,o={}){return fetch(u,o).then(r=>r.json())}

@@ -1,0 +1,1 @@
+Đặt thư viện PHP QR Code thật vào đây khi triển khai QR production; hiện app có SVG fallback.
