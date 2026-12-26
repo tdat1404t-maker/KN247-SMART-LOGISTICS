@@ -1,11 +1,10 @@
-# KN247
-PHP 8 + MySQL + Bootstrap 5 website tra cứu vận đơn, chuyển từ giao diện Figma Make.
+# KN247 - Website Quản lý Vận đơn & Vận chuyển
 
-## Chạy XAMPP
-1. Đặt thư mục `kn247` vào `C:/xampp/htdocs/`.
-2. Bật Apache + MySQL.
-3. Import `database/kn247.sql` vào phpMyAdmin.
-4. Mở `http://localhost/kn247/`.
-5. Admin: `http://localhost/kn247/admin/login` — `admin / admin123`.
+Hệ thống website hỗ trợ quản lý quy trình vận chuyển, theo dõi vận đơn và quản trị nội dung tập trung.
 
-Mẫu tra cứu: `KN247000123`, `KN247000456`.
+- **Live Demo:** https://kn247.rf.gd
+- **Công nghệ:** PHP, MySQL, HTML/CSS, JavaScript (Deploy trên InfinityFree)
+- **Chức năng chính:**
+  - Xác thực người dùng & phân quyền quản trị (Super Admin).
+  - Quản lý vận đơn, cập nhật trạng thái và xử lý đầy đủ nghiệp vụ CRUD.
+  - Quản trị dữ liệu tập trung trực tiếp trên hệ thống.
